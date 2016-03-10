@@ -58,6 +58,10 @@ Sets up the Slimline TinyMCE plugin.
 
 	}
 
+## Hook
+
+Fires on `plugins_loaded`
+
 ## Changelog
 
 - Since 0.1.0
