@@ -1,5 +1,7 @@
 Adds TinyMCE hooks for taxonomy pages.
 
+Developers can control when TinyMCE is added to term descriptions using the `slimline_add_term_tinymce` filter. By default TinyMCE is added for any user who can manage categories.
+
 ## Source
 
 	/**
