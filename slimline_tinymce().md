@@ -60,7 +60,7 @@ Sets up the Slimline TinyMCE plugin.
 
 ## Hook
 
-Fires on `plugins_loaded`
+Fires on `plugins_loaded` at priority 10
 
 ## Changelog
 
